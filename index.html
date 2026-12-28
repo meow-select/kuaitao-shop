@@ -46,4 +46,4 @@ document.getElementById('more').onclick=()=>{shown+=12;apply();};
 // 滑到底自動載入
 new IntersectionObserver(es=>{if(es[0].isIntersecting&&document.getElementById('more').style.display!=='none'){shown+=12;apply();}}).observe(document.getElementById('more'));
 apply();
-</script><script src="assets/images.js"></script></body></html>
+</script><script src="assets/images.js"></script><script>document.querySelectorAll("img").forEach(function(i){var k=i.getAttribute("src").split("/").pop();if(window.KT_IMAGES&&KT_IMAGES[k])i.src=KT_IMAGES[k];});</script></body></html>
