@@ -32,3 +32,12 @@ body.shop{background:#f5f5f5}
 .pcard-cat{position:absolute;top:8px;left:8px;z-index:2;background:#111;color:#ffe600;font-size:12px;font-weight:900;padding:3px 10px;border-radius:999px}
 .pcard-body h3{font-size:17px}
 .pcard-price{font-size:22px}
+/* Gemini修正:緊湊自介列+簡化卡 */
+.bio{display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden}
+.bio-sub{font-size:13px;color:#ddd}
+.soc{color:#111;background:#ffe600;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:900;text-decoration:none}
+.price-row{margin-top:6px;align-items:center}
+#sort{flex:0 0 auto;border:2px solid #171717;border-radius:999px;padding:6px 10px;font-weight:800;background:#fff}
+.pcard-price{color:#e11d48}
+.foot-guides{margin-top:10px}.foot-guides a{color:#ffe600}
+@media(max-width:640px){.bio-sub{display:none}.shop-head{flex-wrap:wrap}.search{flex:1 1 100%}}
