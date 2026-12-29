@@ -51,3 +51,28 @@ body.shop{background:#f5f5f5}
 .ph-life{background:linear-gradient(135deg,#fbcfe8,#f9a8d4)}
 .ph-car{background:linear-gradient(135deg,#ddd6fe,#c4b5fd)}
 .ph-food{background:linear-gradient(135deg,#fed7aa,#fdba74)}
+
+/* 簡潔大字版 2026-12-30：25-45歲好讀 */
+body.shop{background:#fff;color:#1a1a1a;font-size:17px}
+.shop-head{background:#fff;color:#1a1a1a;border-bottom:1px solid #e5e5e5;padding:14px 4%}
+.shop-head .logo{color:#1a1a1a;font-size:24px;font-weight:800}
+.bio-sub{color:#666;font-size:15px}
+.soc{background:#f2f2f2;color:#1a1a1a;font-size:14px;padding:6px 14px}
+.search input{background:#f5f5f5;border:1px solid #ddd;font-size:17px;padding:12px 18px;color:#1a1a1a}
+.shop-bar{background:#fff;top:64px;padding:12px 4% 8px}
+.chip{border:1px solid #ccc;font-size:16px;font-weight:600;padding:9px 20px}
+.chip.on{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
+#sort{border:1px solid #ccc;font-size:16px;padding:9px 12px;font-weight:600}
+.shop-note{font-size:14px;color:#666;margin:8px 0 4px}
+.wall{gap:16px;padding:18px 3%}
+@media(min-width:960px){.wall{grid-template-columns:repeat(4,1fr);gap:22px}}
+.pcard{border:1px solid #e8e8e8;border-radius:14px;box-shadow:none}
+.pcard-cat{background:rgba(255,255,255,.92);color:#333;font-size:13px;font-weight:700;padding:4px 12px}
+.pcard-badge{background:rgba(26,26,26,.75);color:#fff;font-size:13px;font-weight:600;padding:4px 10px}
+.pcard-body{padding:12px 14px 14px;gap:6px}
+.pcard-body h3{font-size:19px;line-height:1.4;font-weight:700}
+.pcard-price{font-size:24px;color:#c81e1e}
+.pcard-go{background:#f2f2f2;color:#1a1a1a;font-size:14px;padding:5px 12px}
+.more{background:#1a1a1a;color:#fff;font-size:17px;padding:14px 44px}
+footer{background:#fafafa;color:#555;border-top:1px solid #e5e5e5;font-size:15px}
+.foot-guides a{color:#1a1a1a}
