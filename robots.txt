@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meow-select.github.io/kuaitao-shop/sitemap.xml

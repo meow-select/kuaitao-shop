@@ -76,3 +76,18 @@ body.shop{background:#fff;color:#1a1a1a;font-size:17px}
 .more{background:#1a1a1a;color:#fff;font-size:17px;padding:14px 44px}
 footer{background:#fafafa;color:#555;border-top:1px solid #e5e5e5;font-size:15px}
 .foot-guides a{color:#1a1a1a}
+
+/* CTR改版 2026-12-30 */
+.ctr-hero{max-width:1180px;margin:0 auto;padding:28px 4% 6px}
+.ctr-hero h1{font-size:clamp(28px,5vw,44px);line-height:1.25;margin:0 0 10px}
+.ctr-hero p{font-size:18px;color:#444;margin:0 0 16px;max-width:760px}
+.ctr-quick{display:flex;gap:10px;flex-wrap:wrap}
+.ctr-quick button{border:0;border-radius:999px;padding:12px 22px;font-size:17px;font-weight:800;cursor:pointer;background:#ee4d2d;color:#fff}
+.ctr-quick button:nth-child(n+2){background:#1a1a1a}
+.ctr-quick #shareBtn{background:#f2f2f2;color:#1a1a1a}
+.pcard-go{background:#ee4d2d!important;color:#fff!important;font-size:15px!important;font-weight:800;padding:7px 14px!important;white-space:nowrap}
+.pcard:active{transform:scale(.985)}
+.ctr-sticky{display:none}
+@media(max-width:640px){.ctr-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid #e5e5e5;padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:8px}
+.ctr-sticky button{flex:1;border:0;border-radius:999px;padding:13px 4px;font-size:16px;font-weight:800;background:#1a1a1a;color:#fff}
+.ctr-sticky button:first-child{background:#ee4d2d}body{padding-bottom:72px}}
