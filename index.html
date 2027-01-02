@@ -68,6 +68,7 @@ footer{background:#0d253d;color:#cbd5e1}
 .top6-price{font-size:17px!important;font-weight:800;color:#0d253d!important;font-variant-numeric:tabular-nums}
 .top6-cta{color:#ff5722!important;font-weight:800;font-size:12.5px!important}
 .shop-bar{position:sticky;top:52px;z-index:4}
+@media(max-width:640px){.pcard-body{padding:10px 10px 12px}.pcard-foot{flex-direction:column;align-items:stretch;gap:6px}.pcard-price{font-size:19px}.pcard-go{display:block;text-align:center;font-size:14px!important;padding:7px 4px!important;white-space:nowrap}}
 @media(min-width:960px){.top6-grid{grid-template-columns:repeat(6,1fr);gap:14px}.top6-imgwrap{aspect-ratio:1/1}.top6 h2{font-size:26px}}
 </style>
 </head>
@@ -355,13 +356,10 @@ function setFilter(f){filter=f;shown=24;document.querySelectorAll('.chip[data-f]
 if(params.get('cat')){filter=params.get('cat');document.querySelectorAll('.chip[data-f]').forEach(x=>x.classList.toggle('on',x.dataset.f===filter));}
 if(params.get('q')){query=params.get('q');document.getElementById('q').value=query;}
 document.querySelectorAll('[data-quick]').forEach(b=>b.onclick=()=>setFilter(b.dataset.quick));
-document.getElementById('shareBtn').onclick=async()=>{const d={title:document.title,text:'115件平價好物，39件NT$200內',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.url);document.getElementById('shareBtn').textContent='連結已複製';}};
+const shareBtn=document.getElementById('shareBtn');if(shareBtn)shareBtn.onclick=async()=>{const d={title:document.title,text:'115件平價好物，39件NT$200內',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(d)}catch(e){}}else{await navigator.clipboard.writeText(d.url);shareBtn.textContent='連結已複製';}};
 // 點擊計數（本機，之後接 GA4/GoatCounter 再換）
 document.querySelectorAll('.pcard-link').forEach(a=>a.addEventListener('click',()=>{try{const k='kt_clicks';const o=JSON.parse(localStorage.getItem(k)||'{}');const k2=a.dataset.subid||a.href;o[k2]=(o[k2]||0)+1;localStorage.setItem(k,JSON.stringify(o));}catch(e){}}));
 
-const heroQ=document.getElementById('heroQ');
-document.getElementById('heroSearch')?.addEventListener('submit',e=>{e.preventDefault();query=heroQ.value.trim();document.getElementById('q').value=query;shown=24;apply();document.getElementById('wall').scrollIntoView({behavior:'smooth'});});
-heroQ?.addEventListener('input',()=>{query=heroQ.value.trim();document.getElementById('q').value=query;shown=24;apply();});
 if(params.get('id')){query='#'+params.get('id').replace(/^#/,'').padStart(3,'0');document.getElementById('q').value=query;if(heroQ)heroQ.value=query;}
 apply();
 </script><script>
