@@ -132,3 +132,6 @@ body.shop{background:#f6f6f4}
 .search input:focus,.ctr-search input:focus{box-shadow:0 0 0 3px rgba(238,77,45,.35)}
 @media(max-width:640px){.wall{gap:12px;padding:12px 12px 8px}.pcard-body h3{font-size:17px}.pcard-price{font-size:22px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* 搜尋為主，移除編號顯示 2027-01-02 */
+.pcard-id,.top6-id{display:none!important}
