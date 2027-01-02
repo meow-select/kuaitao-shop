@@ -9,6 +9,49 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ee4d2d">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+/* Stripe-inspired tokens from getdesign.md DESIGN.md, Gemini 2027-01-02 選型，使用者批准上線 */
+body.shop{background:#f6f9fc;color:#0d253d;font-family:Inter,-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif}
+.shop-head{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid #e3e8ee;color:#0d253d}
+.shop-head .logo{color:#0d253d;letter-spacing:-.02em}
+.bio-sub{color:#64748d}
+.soc{background:#eef2ff;color:#533afd}
+.search input,.ctr-search input{background:#fff;border:1px solid #a8c3de;color:#0d253d}
+.search input:focus,.ctr-search input:focus{box-shadow:0 0 0 3px rgba(83,58,253,.25);border-color:#533afd}
+.ctr-hero{background:linear-gradient(135deg,#eef2ff 0%,#f6f9fc 55%,#fdf2f8 100%);border-radius:0 0 24px 24px}
+.ctr-hero h1{font-weight:300;letter-spacing:-.025em;color:#0d253d}
+.ctr-hero p{color:#273951}
+.ctr-quick button{background:#533afd;border-radius:8px}
+.ctr-quick button:nth-child(n+2){background:#0d253d}
+.ctr-quick #shareBtn{background:#fff;color:#533afd;border:1px solid #e3e8ee}
+.ctr-search button{background:#533afd;border-radius:8px}
+.shop-bar{background:rgba(246,249,252,.94);border-bottom:1px solid #e3e8ee}
+.chip{border:1px solid #e3e8ee;color:#273951;background:#fff}
+.chip:hover{border-color:#533afd;color:#533afd}
+.chip.on{background:#533afd;border-color:#533afd;color:#fff;box-shadow:0 4px 14px rgba(83,58,253,.35)}
+#sort{border:1px solid #e3e8ee;color:#273951}
+.shop-note,.ctr-hint{color:#64748d!important}
+.wall{gap:12px}
+@media(min-width:960px){.wall{gap:16px}}
+.pcard{background:#fff;border:1px solid #e3e8ee;border-radius:12px;box-shadow:0 4px 12px rgba(10,37,64,.08)}
+.pcard:hover{box-shadow:0 12px 28px rgba(0,55,112,.16)}
+.pcard-body{padding:12px 14px 14px}
+.pcard-body h3{font-size:16px;line-height:1.4;font-weight:600;color:#0d253d}
+.pcard-desc{color:#64748d}
+.pcard-price{color:#0d253d;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.pcard-go{background:#ff5722!important;border-radius:8px!important;box-shadow:0 3px 10px rgba(255,87,34,.35)}
+.pcard-cat{background:rgba(255,255,255,.94);color:#533afd}
+.pcard-badge{background:rgba(13,37,61,.82)}
+.top6-card{background:#fff;border:1px solid #e3e8ee;border-radius:12px;box-shadow:0 4px 12px rgba(10,37,64,.08);color:#0d253d}
+.top6-price{color:#0d253d;font-variant-numeric:tabular-nums}
+.top6-cta{color:#533afd}
+.more{background:#533afd;border-radius:8px}
+footer{background:#0d253d;color:#cbd5e1}
+.foot-guides a{color:#fff}
+.ctr-sticky button{background:#0d253d;border-radius:8px}
+.ctr-sticky button:first-child{background:#ff5722}
+</style>
+
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "喵選｜塊陶好物", "url": "https://meow-select.github.io/kuaitao-shop/"}, {"@type": "ItemList", "name": "平價好物推薦", "numberOfItems": 115, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "折疊冰敷風扇", "image": "https://meow-select.github.io/kuaitao-shop/assets/09-ice-fan.webp", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 499, "url": "https://s.shopee.tw/W9IEbFufT"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "衛生紙 36包", "image": "https://meow-select.github.io/kuaitao-shop/assets/10-tissues.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 199, "url": "https://s.shopee.tw/3g6K0Qmt07"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "磁吸支架手機殼", "image": "https://meow-select.github.io/kuaitao-shop/assets/11-magnetic-case.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 179, "url": "https://s.shopee.tw/3BA3PUKKKm"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "手提保鮮盒", "image": "https://meow-select.github.io/kuaitao-shop/assets/14-picnic-box.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 179, "url": "https://s.shopee.tw/4fysxmTxmz"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "透明鞋盒", "image": "https://meow-select.github.io/kuaitao-shop/assets/15-shoe-box.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 190, "url": "https://s.shopee.tw/6AngkY5MAu"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "浴室手機盒", "image": "https://meow-select.github.io/kuaitao-shop/assets/16-bathroom-phone-box.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 264, "url": "https://s.shopee.tw/BWTbUBos2"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "觸控小夜燈", "image": "https://meow-select.github.io/kuaitao-shop/assets/18-bedside-lamp.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 236, "url": "https://s.shopee.tw/1W1rBukjit"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "護眼檯燈", "image": "https://meow-select.github.io/kuaitao-shop/assets/19-desk-lamp.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 108, "url": "https://s.shopee.tw/7pvujZ17L2"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "30W快充頭", "image": "https://meow-select.github.io/kuaitao-shop/assets/22-fast-charger-30w.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 240, "url": "https://s.shopee.tw/40jCAcQ0MT"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "防摔手機殼", "image": "https://meow-select.github.io/kuaitao-shop/assets/23-glass-phone-case.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 148, "url": "https://s.shopee.tw/gSkCao9qI"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "靜音滑鼠", "image": "https://meow-select.github.io/kuaitao-shop/assets/24-wireless-mouse.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 279, "url": "https://s.shopee.tw/4fysxh1BXU"}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Product", "name": "藍牙鍵盤", "image": "https://meow-select.github.io/kuaitao-shop/assets/25-bluetooth-keyboard.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 278, "url": "https://s.shopee.tw/7AgDwIvnkh"}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Product", "name": "35W小冰塊充電頭", "image": "https://meow-select.github.io/kuaitao-shop/assets/28-ice-charger-35w.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 149, "url": "https://s.shopee.tw/AUwfuZjFz4"}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Product", "name": "降噪藍芽耳機", "image": "https://meow-select.github.io/kuaitao-shop/assets/12-earbuds.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 368, "url": "https://s.shopee.tw/4B2abKcRwT"}}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Product", "name": "固態行動電源", "image": "https://meow-select.github.io/kuaitao-shop/assets/13-powerbank.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 1300, "url": "https://s.shopee.tw/4B2abLFMMr"}}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Product", "name": "車載平板支架", "image": "https://meow-select.github.io/kuaitao-shop/assets/17-car-tablet-holder.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 630, "url": "https://s.shopee.tw/1D3PC2q1Y"}}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Product", "name": "車用吸塵器", "image": "https://meow-select.github.io/kuaitao-shop/assets/20-car-vacuum.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 500, "url": "https://s.shopee.tw/AAJpVui5uM"}}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Product", "name": "藍芽喇叭", "image": "https://meow-select.github.io/kuaitao-shop/assets/21-bluetooth-speaker.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 425, "url": "https://s.shopee.tw/9pgz7KLavJ"}}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Product", "name": "機械鍵盤", "image": "https://meow-select.github.io/kuaitao-shop/assets/26-mech-keyboard.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 1195, "url": "https://s.shopee.tw/qmAOg5U3l"}}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Product", "name": "除蟎機", "image": "https://meow-select.github.io/kuaitao-shop/assets/27-mite-vacuum.jpg", "offers": {"@type": "Offer", "priceCurrency": "TWD", "price": 488, "url": "https://s.shopee.tw/A00PJcZf98"}}}]}]}</script><link rel="icon" href="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
 </head>
 <body class="shop">
